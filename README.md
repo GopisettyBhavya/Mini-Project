@@ -11,12 +11,12 @@ Real-Time Routing & VRP Engine with authentication, database persistence, REST A
 - Voice turn-by-turn navigation and analytics
 - Docker, Kubernetes, CI/CD, and AWS deployment files
 
-## Run locally
+## How to run locally
 ```bash
 pip install -r requirements.txt
 python run.py
 ```
-Then open http://localhost:5000/login
+Then open http://localhost:5000/login to access the app.
 
 ## Test
 ```bash
